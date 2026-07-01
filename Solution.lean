@@ -10,8 +10,8 @@ challenge definitions and theorem, then bridges to
 
 variable {ι : Type*} [Fintype ι] [DecidableEq ι]
 
-noncomputable abbrev normHS (A : Matrix ι ι ℂ) : ℝ :=
-  LamplighterStability.normHS A
+noncomputable def normHS (A : Matrix ι ι ℂ) : ℝ :=
+  Real.sqrt ((1 / (Fintype.card ι : ℝ)) * ∑ i, ∑ j, ‖A i j‖ ^ 2)
 
 theorem lamplighter_HS_stability :
     ∃ C c : ℝ, 0 < C ∧ 0 < c ∧
