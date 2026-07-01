@@ -1,0 +1,13 @@
+name = "LamplighterComparator"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "RequestProject"
+git = "https://github.com/vidick/lamplighter-lean.git"
+rev = "4dc11f875d7fb438255a0c64fd8972f91d28ffda"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
