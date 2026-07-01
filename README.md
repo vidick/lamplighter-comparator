@@ -5,7 +5,52 @@ Independent verification, via
 [lamplighter-lean](https://github.com/vidick/lamplighter-lean) library proves
 the main theorem:
 
-> Polynomial Hilbert-Schmidt stability of the lamplighter group.
+> **Polynomial Hilbert-Schmidt stability of the lamplighter group.**
+>
+> Let $0 < \kappa \leq 1/2$. Let
+>
+> $$
+> M = \left\lceil C\kappa^{-20}\log(2/\kappa)\right\rceil,
+> \qquad
+> \varepsilon = c\,\kappa^7/M^2,
+> $$
+>
+> for universal constants $C,c>0$.
+>
+> Then for every $d \in \mathbb{N}$ and $A,T \in U(d)$ unitaries such that
+>
+> $$
+> \left\lVert A^2 - 1 \right\rVert_{\mathrm{HS}} \leq \varepsilon
+> $$
+>
+> and
+>
+> $$
+> \left\lVert [A, T^{-i}AT^i] \right\rVert_{\mathrm{HS}} \leq \varepsilon
+> \qquad \text{for all } 0 \leq i \leq 2M,
+> $$
+>
+> there exist unitaries $\widetilde{A},\widetilde{T} \in U(d)$ such that
+>
+> $$
+> \widetilde{A}^2 = 1
+> $$
+>
+> and
+>
+> $$
+> \widetilde{T}^{-i}\widetilde{A}\widetilde{T}^i
+> \text{ commutes with } \widetilde{A}
+> \qquad \text{for all } i \in \mathbb{Z},
+> $$
+>
+> and further
+>
+> $$
+> \left\lVert A - \widetilde{A} \right\rVert_{\mathrm{HS}} \leq \kappa,
+> \qquad
+> \left\lVert T - \widetilde{T} \right\rVert_{\mathrm{HS}} \leq \kappa.
+> $$
 
 ## What to audit
 
