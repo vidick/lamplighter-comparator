@@ -7,12 +7,16 @@ the main theorem:
 
 > **Polynomial Hilbert-Schmidt stability of the lamplighter group.**
 >
+> For $A\in M_d(\mathbb{C})$ let
+>
+> $$\left\lVert A\right\rVert_{\mathrm{HS}}^2=\frac{1}{d}Tr(AA^*).$$
+> 
 > Let $0 < \kappa \leq 1/2$. Let
 >
 > $$
 > M = \left\lceil C\kappa^{-20}\log(2/\kappa)\right\rceil,
 > \qquad
-> \varepsilon = c\,\kappa^7/M^2,
+> \varepsilon = c \kappa^7/M^2,
 > $$
 >
 > for universal constants $C,c>0$.
@@ -67,8 +71,7 @@ propext, Quot.sound, Classical.choice
 ```
 
 `Solution.lean` bridges the challenge statement to
-`LamplighterStability.lamplighter_HS_stability` in the `lamplighter-lean`
-library. Comparator rebuilds both modules in a sandbox, exports them with
+`LamplighterStability.lamplighter_HS_stability` in the [lamplighter-lean](https://github.com/vidick/lamplighter-lean) library. Comparator rebuilds both modules in a sandbox, exports them with
 `lean4export`, compares the statements, checks the axioms, and replays the
 proof through the Lean kernel.
 
